@@ -1,0 +1,3 @@
+Settings
+***
+@BaseName='mybase'
